@@ -38,6 +38,17 @@ Two-sided creator-brand marketplace and campaign workspace built for Indonesian 
 
 ---
 
+## Interactive Demo Walkthrough
+
+Visit **[creatorku.web.id/brand](https://creatorku.web.id/brand)** to evaluate both sides of the marketplace with zero registration:
+
+| Demo Role | Persona | Flows You Can Test Immediately |
+| :--- | :--- | :--- |
+| **Brand Demo** | GlowLab Skincare (D2C Beauty) | Filter 100+ UGC creators, run AI Brief Generator, send contract offer, inspect simulated payment holding, review 9:16 drafts & release payout |
+| **Creator Demo** | Vania Putri (Top UGC Creator, Bandung) | Review incoming brand offers, sign digital contracts, submit 9:16 vertical video drafts, handle revisions, inspect public LinkPage storefront & payout wallet |
+
+---
+
 ## System & Workflow Architecture
 
 ```mermaid
